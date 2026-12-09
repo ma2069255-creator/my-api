@@ -1,7 +1,19 @@
-POST  http://localhost:3000/books
+POST http://localhost:3000/books
 Content-Type: application/json
 
 {
   "title": "Refactoring",
   "author": "Martin Fowler"
 }
+###
+PUT http://localhost:3000/books/1
+Content-Type: application/json
+
+{
+  "title": "Clean Code 2",
+  "author": "Robert Martin"
+}
+### 
+DELETE http://localhost:3000/books/2
+###
+GET http://localhost:3000/books
