@@ -10,3 +10,8 @@ A simple REST API built with Node.js and Express.
 4. Open http://localhost:3000
 ## Endpoints
 - GET '/' : returns a hello message
+- GET '/books' : list all books
+- GET '/books/:id' : get one book
+- POST '/books' : add abook
+- PUT '/books/:id' : update abook
+- DELETE '/books/:id' : delete a book
