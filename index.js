@@ -19,5 +19,14 @@ app.get('/books/:id', (req, res) => {
     }
     res.json(book);
 });
+app.post('/books', (req, res) => {
+    const { title, author } = req.body;
+    if (!title || !author) {
+        return res.status(400).json({ message: 'Title and author are required' });
+    }
+    const newBook = { id: books.length ? books[books.length - 1].id + 1 : 1, title, author };
+    books.push(newBook);
+    res.status(201).json(newBook);
+});
 
 app.listen(3000, () => console.log('Running on 3000'));
